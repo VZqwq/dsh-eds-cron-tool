@@ -34,6 +34,7 @@
     "README_zhtw.md",
     "LICENSE"
   ],
+  "publishConfig": { "access": "public" },
   "scripts": {
     "test": "node --test test.mjs"
   },
