@@ -2,6 +2,8 @@
 
 DSH Host 插件：每次 DSH 启动时扫描所有标题以 `[EDS]` 开头的活动 Schedule 任务，把它们的计划时间统一改成 2099 年 1 月 1 日 00:00:00，并在当天还没有运行过时立即补跑一次。
 
+`EDS` 是 `Every Day Start` 的缩写，表示需要在每天首次启动时自动执行的任务。
+
 ## 行为
 
 - 启动时调用 `ctx.schedule.catalog()` 读取全部任务，只处理 `title` 以 `[EDS]` 开头且 `status` 为 `active` 的任务。
