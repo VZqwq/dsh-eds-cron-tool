@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "每日 EDS 任务调度",
+    "description": "每次 DSH 启动时把标题以 [EDS] 开头的活动 Schedule 任务改到 2099 年 1 月 1 日 00:00，并在当天尚未运行时补跑一次。EDS 是 Every Day Start 的缩写。"
+  }
+}

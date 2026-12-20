@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Daily EDS task scheduler",
+    "description": "Moves active Schedule tasks whose title starts with [EDS] to 2099-01-01 00:00 and runs each one once on the first DSH start of the day if it has not run yet. EDS stands for Every Day Start."
+  }
+}
