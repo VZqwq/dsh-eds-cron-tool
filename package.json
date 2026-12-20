@@ -1,0 +1,17 @@
+{
+  "name": "dsh-daily-eds-tool",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "DSH Host 插件：每次启动时把 [EDS] 自动化任务改到 2099 年并补跑当天未运行的任务",
+  "keywords": ["deepseek-harness", "dsh", "cordis", "plugin", "schedule", "automation", "eds"],
+  "exports": {
+    ".": "./index.js",
+    "./sync": "./sync.js"
+  },
+  "files": ["index.js", "sync.js", "cordis.patch.yml", "README.md", "LICENSE"],
+  "scripts": {
+    "test": "node --test test.mjs"
+  },
+  "engines": { "dsh": "^0.3.0-rc.4" },
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } }
+}

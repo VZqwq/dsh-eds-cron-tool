@@ -1,0 +1,6 @@
+- insert:
+    - id: dsh-daily-eds-tool
+      name: dsh-daily-eds-tool
+      config:
+        titlePrefix: '[EDS]'
+        timeZone: Asia/Shanghai
