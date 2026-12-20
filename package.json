@@ -1,5 +1,5 @@
 {
-  "name": "dsh-daily-eds-tool",
+  "name": "@vzqwq/dsh-eds-cron-tool",
   "version": "1.0.0",
   "type": "module",
   "description": "DSH Host 插件：每次启动时把 [EDS] 自动化任务改到 2099 年并补跑当天未运行的任务",
@@ -7,11 +7,11 @@
   "author": "VZqwq",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/VZqwq/dsh-daily-eds-tool.git"
+    "url": "git+https://github.com/VZqwq/dsh-eds-cron-tool.git"
   },
-  "homepage": "https://github.com/VZqwq/dsh-daily-eds-tool#readme",
+  "homepage": "https://github.com/VZqwq/dsh-eds-cron-tool#readme",
   "bugs": {
-    "url": "https://github.com/VZqwq/dsh-daily-eds-tool/issues"
+    "url": "https://github.com/VZqwq/dsh-eds-cron-tool/issues"
   },
   "keywords": ["deepseek-harness", "dsh", "cordis", "plugin", "schedule", "automation", "eds"],
   "icon": "./icon.svg",
