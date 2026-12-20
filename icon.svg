@@ -1,0 +1,14 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="15.5" cy="14.5" r="10" stroke="url(#eds-clock-gradient)" stroke-width="2.2" />
+  <path d="M15.5 8.2V14.5L19.8 16.8" stroke="url(#eds-clock-gradient)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="15.5" cy="14.5" r="1.4" fill="url(#eds-clock-gradient)" />
+  <path d="M21.2 26.7H16V33.1H21.2M16 29.9H20.4" stroke="#2F62C4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M22.6 26.7H25.1C26.9 26.7 27.9 27.8 27.9 29.9C27.9 32 26.9 33.1 25.1 33.1H22.6V26.7Z" stroke="#2F62C4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M33.5 28.2C33.1 27.3 32.3 26.8 31.3 26.8C29.9 26.8 29 27.4 29 28.3C29 29.1 29.6 29.5 31 29.8L31.9 30C33.3 30.3 34 30.9 34 31.9C34 32.9 33 33.5 31.3 33.5C29.9 33.5 28.9 33 28.4 32" stroke="#2F62C4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <defs>
+    <linearGradient id="eds-clock-gradient" x1="5.5" y1="4.5" x2="25.5" y2="24.5" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67C7FE" />
+      <stop offset="1" stop-color="#3F77D8" />
+    </linearGradient>
+  </defs>
+</svg>

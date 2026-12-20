@@ -6,9 +6,10 @@
   "keywords": ["deepseek-harness", "dsh", "cordis", "plugin", "schedule", "automation", "eds"],
   "exports": {
     ".": "./index.js",
-    "./sync": "./sync.js"
+    "./sync": "./sync.js",
+    "./icon": "./icon.svg"
   },
-  "files": ["index.js", "sync.js", "cordis.patch.yml", "README.md", "LICENSE"],
+  "files": ["index.js", "sync.js", "cordis.patch.yml", "icon.svg", "README.md", "LICENSE"],
   "scripts": {
     "test": "node --test test.mjs"
   },
