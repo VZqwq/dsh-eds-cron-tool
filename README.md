@@ -10,7 +10,7 @@ A DSH Host plugin that scans active Schedule tasks whose title starts with `[EDS
 - Rewrites other timing through `ctx.schedule.edit` to `DTSTART;TZID=<timeZone>:20990101T000000` plus `RRULE:FREQ=YEARLY`.
 - Converts `lastDelivery.deliveredAt` to the configured time zone. If the task has not run today, calls `ctx.schedule.run` to run it once now; tasks that already ran today are skipped.
 - Paused and ended tasks are left untouched.
-- A failure on one task is logged and does not block other tasks.
+- A failure on one task is logged and does not block other tasks; the first sync runs a few seconds after startup and retries automatically when a task fails or throws, writing the last failure to `~/.dsh/logs/eds-cron-tool.log`.
 - No extra marker file is needed; whether a task ran today is read from the Schedule delivery receipt.
 
 ## Requirements

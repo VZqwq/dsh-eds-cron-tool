@@ -10,7 +10,7 @@
 - 任務目前時間規則不是 `DTSTART;TZID=<timeZone>:20990101T000000` 加 `RRULE:FREQ=YEARLY` 時，用 `ctx.schedule.edit` 改成該規則。
 - 若任務的 `lastDelivery.deliveredAt` 按 `timeZone` 換算後不是今天，則呼叫 `ctx.schedule.run` 立即執行一次；今天已經執行過就跳過。
 - 暫停或已結束的任務不會更動也不會補跑。
-- 單一任務處理失敗只記錄日誌，不影響其他任務。
+- 單一任務處理失敗只記錄日誌，不影響其他任務；啟動後首次同步會延遲幾秒，有任務失敗或異常時自動重試，重試仍失敗會寫入 `~/.dsh/logs/eds-cron-tool.log`。
 - 不需要額外標記檔案，判斷是否執行過直接讀 Schedule 自己儲存的投遞回執。
 
 ## 前置條件
