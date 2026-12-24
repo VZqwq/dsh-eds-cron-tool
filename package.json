@@ -3,7 +3,7 @@
   "version": "1.0.1",
   "type": "module",
   "description": "DSH Host 插件：每次启动时把 [EDS] 自动化任务改到 2099 年并补跑当天未运行的任务",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "author": "VZqwq",
   "repository": {
     "type": "git",
